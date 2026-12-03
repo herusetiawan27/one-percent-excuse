@@ -17,8 +17,13 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Revision (pass 3, coordinator): "my charger" became "the charger" —
+// a hotel notice speaks impersonally, not possessively — and "your
+// unsaved essay" became "that unsaved essay", pointing at the victim's
+// loss instead of restating ownership; both keep the hotel voice tight
+// through the punchline.
 export const ENTRY =
-  "Checkout is at 1%: my charger is in the other room, the Wi-Fi password is now 'goodbye,' and your deposit — your unsaved essay — is non-refundable.";
+  "Checkout is at 1%: the charger is in the other room, the Wi-Fi password is now 'goodbye,' and your deposit — that unsaved essay — is non-refundable.";
 
 // The sealed gate from the competition kit: 1 to 200 characters.
 const MAX_CHARS = 200;
